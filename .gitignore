@@ -17,6 +17,10 @@ previews/markets/*-source.json
 previews/markets/*-structure.json
 previews/markets/*-before.png
 
+# Offline single-file build output (≈103 MB, exceeds Git hosting limits; regenerate with
+#   node scripts/build-offline-html.mjs)
+义犹未尽-离线版.html
+
 # Superseded noon draft and local authoring recovery copies (final source is in the asset pack).
 previews/markets/noon-authoring/
 previews/markets/noon-authoring-v2/*.blend
